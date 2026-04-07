@@ -18,4 +18,9 @@ def plot_predictions(y_true, y_pred):
 def plot_eigenvalues(eigenvalues):
     plt.plot(sorted(eigenvalues, reverse=True), marker='o')
     plt.title("Eigenvalue Importance")
+
+    plt.xlabel("Eigenvalue Index (Feature Direction)")
+    plt.ylabel("Eigenvalue Magnitude (Importance)")
+
+    plt.grid()
     plt.show()
