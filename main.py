@@ -45,7 +45,7 @@ print("First 5 Actual Prices:", b[:5].flatten())
 print("First 5 Predicted Prices:", y_pred[:5].flatten())
 
 # Eigen analysis
-eigenvalues, eigenvectors = eigen_analysis(A)
+eigenvalues, eigenvectors = eigen_analysis(A, features)
 
 print("\n--- EIGENVALUE ANALYSIS ---")
 print("Eigenvalues:\n", eigenvalues)
